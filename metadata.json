@@ -1,0 +1,6 @@
+{
+  "name": "বাংলা পঞ্জিকা 2027",
+  "description": "পশ্চিমবঙ্গ (কলকাতা, IST) ভিত্তিক 2027 সালের (১৪৩৩–১৪৩৪ বঙ্গাব্দ) আধুনিক বাংলা ক্যালেন্ডার, সূর্যোদয়-সূর্যাস্ত, পঞ্জিকা, ছুটি ও উৎসবের তালিকা এবং দৈনিক রাশিফল।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
